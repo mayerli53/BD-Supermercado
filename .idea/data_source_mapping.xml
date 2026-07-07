@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/src/main/java/DAO/CatalogoAlmacenDAO.java" value="db01fae4-3397-4bb7-94b5-89bbde8a6ff1" />
+    <file url="file://$PROJECT_DIR$/src/main/java/DAO/CategoriaDAO.java" value="db01fae4-3397-4bb7-94b5-89bbde8a6ff1" />
+    <file url="file://$PROJECT_DIR$/src/main/java/DAO/ClienteDAO.java" value="db01fae4-3397-4bb7-94b5-89bbde8a6ff1" />
+    <file url="file://$PROJECT_DIR$/src/main/java/DAO/EmpleadoDAO.java" value="db01fae4-3397-4bb7-94b5-89bbde8a6ff1" />
+    <file url="file://$PROJECT_DIR$/src/main/java/DAO/GeneroDAO.java" value="db01fae4-3397-4bb7-94b5-89bbde8a6ff1" />
+    <file url="file://$PROJECT_DIR$/src/main/java/DAO/IngresoDAO.java" value="db01fae4-3397-4bb7-94b5-89bbde8a6ff1" />
+    <file url="file://$PROJECT_DIR$/src/main/java/DAO/InventarioDAO.java" value="db01fae4-3397-4bb7-94b5-89bbde8a6ff1" />
+    <file url="file://$PROJECT_DIR$/src/main/java/DAO/ProductoDAO.java" value="db01fae4-3397-4bb7-94b5-89bbde8a6ff1" />
+    <file url="file://$PROJECT_DIR$/src/main/java/DAO/ProductoProveedorDAO.java" value="db01fae4-3397-4bb7-94b5-89bbde8a6ff1" />
+    <file url="file://$PROJECT_DIR$/src/main/java/DAO/ProveedorDAO.java" value="db01fae4-3397-4bb7-94b5-89bbde8a6ff1" />
+    <file url="file://$PROJECT_DIR$/src/main/java/DAO/ProveedorMaterialDAO.java" value="db01fae4-3397-4bb7-94b5-89bbde8a6ff1" />
+    <file url="file://$PROJECT_DIR$/src/main/java/DAO/UsuarioDAO.java" value="db01fae4-3397-4bb7-94b5-89bbde8a6ff1" />
+    <file url="file://$PROJECT_DIR$/src/main/java/DAO/VentaDAO.java" value="db01fae4-3397-4bb7-94b5-89bbde8a6ff1" />
+  </component>
+</project>
