@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$PROJECT_DIR$/src/main/java/DAO/CatalogoAlmacenDAO.java" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/src/main/java/DAO/CategoriaDAO.java" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/src/main/java/DAO/ClienteDAO.java" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/src/main/java/DAO/EmpleadoDAO.java" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/src/main/java/DAO/GeneroDAO.java" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/src/main/java/DAO/IngresoDAO.java" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/src/main/java/DAO/InventarioDAO.java" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/src/main/java/DAO/ProductoDAO.java" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/src/main/java/DAO/ProductoProveedorDAO.java" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/src/main/java/DAO/ProveedorDAO.java" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/src/main/java/DAO/ProveedorMaterialDAO.java" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/src/main/java/DAO/UsuarioDAO.java" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/src/main/java/DAO/VentaDAO.java" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/src/main/java/ventanas/FrmDashboard.java" dialect="MySQL" />
+  </component>
+</project>
